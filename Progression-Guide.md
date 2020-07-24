@@ -50,3 +50,13 @@ Just keep moving to the right till you reach the Dawn Warriors. Enter the hidden
 ## Altrnatively:
 * Furture Henesys (lvl 200+)/ Future Perion (lvl 225+) is a alternative spot.
 * Furutre Henesys: From the ToT middle portal, take the portal farthest right, then enter the left portal. Then keep moving left till you reach the end (Should be the blue birds). This is a great map for Mages, Shadowers, DKs.
+
+## Kaotic Tower:
+Mobs do not drop items or mesos. They only drop Monster Coins. At higher levels, Mobs drop higher amount of coins.
+
+Has a total of 20 Levels. Each 10 Character level will allow you to access the next Level of the tower. For example, if you are lvl 5x, then you can only access up to Level 6 of the tower. To fully unlock the tower, you have to be lvl 190. 
+
+There is also Check points so you do not need to climb the tower again right from the beginning. At lvl 50, you are able to teleport to Level 5 of the tower through the NPC in the tower. 
+
+At lvl 100, you are able to teleport to Level 10 of the tower
+At lvl 150, Level 15 and so on...
